@@ -31,9 +31,7 @@ dist-ssr
 # Firebase
 .firebase
 .firebaserc
-firebase.json
-firestore.rules
-firestore.indexes.json
+# Note: firebase.json, firestore.rules, and firestore.indexes.json should be committed
 
 # Firebase Admin SDK (contains sensitive credentials - DO NOT COMMIT)
 *-firebase-adminsdk-*.json
